@@ -221,7 +221,8 @@ instead (`SECURITY.md`).
   only once `ci` passed on it.
 - Modal is deployed from the dev Mac with `scripts/deploy_modal.py` (`--check` first),
   which refuses unless both checkouts match GitHub and `ci` passed on them.
-- `keepalive.yml` pings the service every ten minutes and the database once a day.
+- `keepalive.yml` pings the database through the service once a day, so Supabase never
+  pauses the project. The service is on a paid Render instance, which never spins down.
 
 ## Layout
 
